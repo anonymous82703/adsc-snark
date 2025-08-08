@@ -25,13 +25,7 @@ Build instructions
 sudo apt-get install build-essential cmake libgmp3-dev libssl-dev pkg-config libboost-all-dev
 ```
 
-1. Clone submodules
-
-```
-git submodule init && git submodule update
-```
-
-2. Configure
+1. Configure
 
 ```
 mkdir build && cd build
@@ -52,7 +46,7 @@ Example:
 cmake -DCURVE=BN183 ..
 ```
 
-3. Build
+2. Build
 
 Demo Applications: Flight Control and 3 DOF PID Controller
 
